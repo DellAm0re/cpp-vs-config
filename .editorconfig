@@ -1,0 +1,15 @@
+# EditorConfig is awesome: https://EditorConfig.org
+root = true
+
+# Generic settings for C/C++ files
+[*.{c,cc,cpp,cxx,h,hpp,hxx,ipp,ixx}]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+trim_trailing_whitespace = true
+
+# Keep preprocessor indentation neat in VS
+# Values: leftmost_column | one_tab | keep
+cpp_indent_preprocessor = leftmost_column

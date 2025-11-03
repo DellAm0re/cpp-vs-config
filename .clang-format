@@ -1,0 +1,32 @@
+BasedOnStyle: Google
+Language: Cpp
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+
+# Braces & layout
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: Empty
+AllowShortBlocksOnASingleLine: false
+AlwaysBreakTemplateDeclarations: Yes
+
+# Spacing
+PointerAlignment: Left
+SpacesInParentheses: false
+SpaceAfterCStyleCast: false
+SpaceBeforeParens: ControlStatements
+SpaceBeforeRangeBasedForLoopColon: true
+
+# Includes
+SortIncludes: true
+IncludeBlocks: Regroup
+
+# Indentation rules
+IndentCaseLabels: true
+IndentPPDirectives: AfterHash
+Cpp11BracedListStyle: true
+AccessModifierOffset: -2
+
+# Comments
+ReflowComments: true
